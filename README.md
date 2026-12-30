@@ -1,3 +1,6 @@
+# CellFirstSyn
+
+The source code and documentation are in the [CellFirstSyn directory](CellFirstSyn/README.md).
 [README.md](https://github.com/user-attachments/files/37000159/README.md)
 # CellFirstSyn: Drug synergy prediction with cell-first modulation and atom-level cross-attention
 
