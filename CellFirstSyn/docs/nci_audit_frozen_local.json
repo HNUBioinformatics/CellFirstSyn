@@ -1,0 +1,165 @@
+{
+  "audit_sklearn_version": "1.7.2",
+  "audit_numpy_version": "2.5.3",
+  "prepared_rows": 74139,
+  "drug_count": 87,
+  "cell_count": 55,
+  "unordered_pair_count": 1663,
+  "asset_shapes": {
+    "morgan": [
+      87,
+      2048
+    ],
+    "expression": [
+      55,
+      651
+    ],
+    "node_features": [
+      2518,
+      7
+    ],
+    "edge_index": [
+      2,
+      5342
+    ],
+    "edge_attr": [
+      5342,
+      3
+    ],
+    "padded_index": [
+      87,
+      101
+    ],
+    "valid_mask": [
+      87,
+      101
+    ],
+    "distance_bucket": [
+      87,
+      101,
+      101
+    ],
+    "drug_ids": [
+      87
+    ],
+    "cell_ids": [
+      55
+    ]
+  },
+  "raw_source_hashes_match_report": {
+    "labels": true,
+    "smiles": true,
+    "expression": true
+  },
+  "protocols": {
+    "random": {
+      "folds": [
+        {
+          "fold": 0,
+          "train": 53379,
+          "validation": 5932,
+          "test": 14828,
+          "test_ids_match_archived_oof": true,
+          "matching_test_ids": 14828,
+          "local_make_splits_test_match": true
+        },
+        {
+          "fold": 1,
+          "train": 53379,
+          "validation": 5932,
+          "test": 14828,
+          "test_ids_match_archived_oof": true,
+          "matching_test_ids": 14828,
+          "local_make_splits_test_match": true
+        },
+        {
+          "fold": 2,
+          "train": 53379,
+          "validation": 5932,
+          "test": 14828,
+          "test_ids_match_archived_oof": true,
+          "matching_test_ids": 14828,
+          "local_make_splits_test_match": true
+        },
+        {
+          "fold": 3,
+          "train": 53379,
+          "validation": 5932,
+          "test": 14828,
+          "test_ids_match_archived_oof": true,
+          "matching_test_ids": 14828,
+          "local_make_splits_test_match": true
+        },
+        {
+          "fold": 4,
+          "train": 53380,
+          "validation": 5932,
+          "test": 14827,
+          "test_ids_match_archived_oof": true,
+          "matching_test_ids": 14827,
+          "local_make_splits_test_match": true
+        }
+      ],
+      "all_test_ids_match_archived_oof": true,
+      "archived_pairout_groups_disjoint": null,
+      "fusion_max_absolute_difference": 7.105427357601002e-14
+    },
+    "pairout": {
+      "folds": [
+        {
+          "fold": 0,
+          "train": 53251,
+          "validation": 6060,
+          "test": 14828,
+          "test_ids_match_archived_oof": true,
+          "matching_test_ids": 14828,
+          "local_make_splits_test_match": false,
+          "reconstructed_pair_groups_disjoint": true
+        },
+        {
+          "fold": 1,
+          "train": 53436,
+          "validation": 5875,
+          "test": 14828,
+          "test_ids_match_archived_oof": true,
+          "matching_test_ids": 14828,
+          "local_make_splits_test_match": false,
+          "reconstructed_pair_groups_disjoint": true
+        },
+        {
+          "fold": 2,
+          "train": 53358,
+          "validation": 5953,
+          "test": 14828,
+          "test_ids_match_archived_oof": true,
+          "matching_test_ids": 14828,
+          "local_make_splits_test_match": false,
+          "reconstructed_pair_groups_disjoint": true
+        },
+        {
+          "fold": 3,
+          "train": 53434,
+          "validation": 5877,
+          "test": 14828,
+          "test_ids_match_archived_oof": true,
+          "matching_test_ids": 14828,
+          "local_make_splits_test_match": false,
+          "reconstructed_pair_groups_disjoint": true
+        },
+        {
+          "fold": 4,
+          "train": 53501,
+          "validation": 5811,
+          "test": 14827,
+          "test_ids_match_archived_oof": true,
+          "matching_test_ids": 14827,
+          "local_make_splits_test_match": false,
+          "reconstructed_pair_groups_disjoint": true
+        }
+      ],
+      "all_test_ids_match_archived_oof": true,
+      "archived_pairout_groups_disjoint": true,
+      "fusion_max_absolute_difference": 5.684341886080802e-14
+    }
+  }
+}
